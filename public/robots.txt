@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin
+Disallow: /admin/*
+Disallow: /konto
+Disallow: /konto/*
+Disallow: /koszyk
+Disallow: /koszyk/*
+Disallow: /zamowienie
+Disallow: /zamowienie/*
+Disallow: /logowanie
+Disallow: /rejestracja
+
+Sitemap: https://vibezz-perfumes.pl/sitemap.xml
